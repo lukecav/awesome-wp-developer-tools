@@ -291,3 +291,6 @@ A collection of plugins, starter themes and tools to make WordPress development 
 * [Sage](https://roots.io/sage/) - A starter theme with a modern development workflow. Built to use Sass, ESlint, Webpack, imagemin, Browsersync, and Blade templates. Includes integrations for Bootstrap, Foundation, Bulma, Tachyons, and Tailwind.
 * [Underscores](https://github.com/Automattic/_s) - Hi. I'm a starter theme called _s, or underscores, if you like. I'm a theme meant for hacking so don't use me as a Parent Theme. Instead try turning me into the next, most awesome, WordPress theme out there.
 * [WP Emerge Theme](https://github.com/htmlburger/wpemerge-theme) - Built around the WP Emerge framework with features such as routing, middleware, controllers and multiple template engines. Powered by Webpack 4, ES6 and SASS with a multitude of developer-orientied tools like browsersync, automatic sprite generation, lints for PHP, JS and CSS and more.
+
+
+- [PR Pilot](https://github.com/tcconnally/pr-pilot) - AI-native code quality. 5 autonomous agents handle the entire PR review pipeline — review, fix, test, verify, decide.
