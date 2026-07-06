@@ -1,4 +1,6 @@
 # Awesome WP Developer Tools
+- [ContinueWith](https://continuewith.ai) - Let visitors continue any website page inside ChatGPT, Claude, Gemini, Grok, Perplexity, Mistral, and other AI assistants in one click.
+
 A collection of plugins, starter themes and tools to make WordPress development easier.
 
 ## Table Of Contents
