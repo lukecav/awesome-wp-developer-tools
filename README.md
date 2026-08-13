@@ -25,6 +25,7 @@ A collection of plugins, starter themes and tools to make WordPress development 
 
 ## WordPress Plugins
 * [A Healthier Option](https://github.com/zao-web/a-healthier-option) - Ever had an unwieldy options table slow you down and cause crazy errors? Maybe you have, but don't know it? A Healthier Option helps your options table get back into shape.
+- [AI Alt Text Generator](https://github.com/DeusAcc/ai-alt-text-generator) - WordPress plugin that scans the Media Library and generates missing image ALT text automatically via a vision AI model (BYOK: your own OpenAI-compatible key, free tiers included). GPLv2, no subscription.
 * [AceIDE](https://wordpress.org/plugins/aceide/) - AceIDE is a WordPress code editor with the long term goal of becoming the ultimate environment to code/develop WordPress themes and plugins.
 * [Add Admin CSS](https://wordpress.org/plugins/add-admin-css/) - Interface for easily defining additional CSS (inline and/or by URL) to be added to all administration pages.
 * [Admin Menu in Frontend](https://wordpress.org/plugins/admin-menu-in-frontend/) - Allows to show admin menu when viewing site.
