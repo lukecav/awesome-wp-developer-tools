@@ -2,9 +2,15 @@
 A collection of plugins, starter themes and tools to make WordPress development easier.
 
 ## Table Of Contents
+* [WordPress Libraries](#wordpress-libraries)
 * [WordPress API Libraries](#wordpress-api-libraries)
 * [WordPress Plugins](#wordpress-plugins)
 * [WordPress Starter Themes](#wordpress-starter-themes)
+
+## WordPress Libraries
+* [Cortex](https://github.com/Brain-WP/Cortex) - Cortex is routing system for WordPress based on FastRoute.
+* [Controller](https://github.com/soberwp/controller) - WordPress package to enable a controller when using Blade with Sage.
+* [WP Emerge](https://github.com/htmlburger/wpemerge) - A micro framework which modernizes WordPress as a CMS development by providing tools to implement MVC and more.
 
 ## WordPress API Libraries
 * [wp-api-base](https://github.com/wp-api-libraries/wp-api-base) - Abstract PHP class to build additional WordPress APIs.
@@ -36,8 +42,10 @@ A collection of plugins, starter themes and tools to make WordPress development 
 * [Adminimize](https://wordpress.org/plugins/adminimize/) - Visually compresses the administrative meta-boxes so that more admin page content can be initially seen. The plugin that lets you hide 'unnecessary' items from the WordPress administration menu, for all roles of your install. You can also hide post meta controls on the edit-area to simplify the interface. It is possible to simplify the admin in different for all roles.
 * [Allow Multiple Accounts](https://wordpress.org/plugins/allow-multiple-accounts/) - Allow multiple user accounts to be created, registered, and updated having the same email address.
 * [Amr Users](https://wordpress.org/plugins/amr-users/) - Configurable users listings by meta keys and values, comment count and post count. Includes  display, inclusion, exclusion, sorting configuration and an option to export to CSV.
+* [Amuga Ajax Log](https://wordpress.org/plugins/amuga-ajax-log/) - Log admin-ajax hits for troubleshooting purposes.
 * [Attachments](https://wordpress.org/plugins/attachments/) - Attachments gives the ability to append any number of Media Library items to Pages, Posts, and Custom Post Types.
 * [ARI Adminer](https://wordpress.org/plugins/ari-adminer/) - This plugin connects WordPress and Adminer database management tool. Can work with MySQL, PostgreSQL and SQLite databases.
+* [Ascendoor Metadata Manager](https://wordpress.org/plugins/ascendoor-metadata-manager/) - View and manage posts, terms, users and comments metadata.
 * [Auto Upload Images](https://wordpress.org/plugins/auto-upload-images/) - Automatically upload and import external images of a post to Wordpress upload directory and media management.
 * [AJAX Action Wrapper](https://github.com/YahnisElsts/ajax-wrapper) - This helper library makes it easier to handle AJAX requests in WordPress plugins.
 * [AutomatePlus – Mautic for WordPress](https://wordpress.org/plugins/automate-mautic/) - Add registered WP users and commentors to mautic contacts.
@@ -54,11 +62,11 @@ A collection of plugins, starter themes and tools to make WordPress development 
 * [Bulk Actions Select All](https://wordpress.org/plugins/bulk-actions-select-all/) - Bulk Actions For All Posts adds an option to the posts overview in the WordPress Admin to select “All Posts”. By default, WordPress only allows you to select the posts on the current page.
 * [Bulk Block Converter](https://wordpress.org/plugins/bulk-block-converter/) - Quickly convert all content to WordPress 5 blocks. An extremely useful tool when upgrading to the WordPress 5 Gutenberg editor.
 * [Bulk Change Role](https://wordpress.org/plugins/bulk-role-change/) - Transfer all users from one role to another.
-* [Carbon Fields](https://wordpress.org/plugins/carbon-fields/) - Developer-oriented library for WordPress custom fields for all types of WordPress content.
 * [Carbon Field: Display Checkbox](https://github.com/statenweb/carbon-field-display-checkbox) - Display Field extension for Carbon Fields. Displays "yes" instead of 1 for displaying checkbox values.
 * [Cavalcade](https://github.com/humanmade/Cavalcade) - A better wp-cron. Horizontally scalable, works perfectly with multisite.
 * [CF7 to Zapier](https://wordpress.org/plugins/cf7-to-zapier/) - Use Contact Form 7 as a trigger to Zapier.
 * [Child Theme Configurator](https://wordpress.org/plugins/child-theme-configurator/) - Generates a child theme based on an existing theme, and even migrates all of your settings to the child theme from the parent (like widgets and menus).
+* [Classic Widgets)](https://wordpress.org/plugins/classic-widgets/) - Enables the classic widgets settings screens in Appearance - Widgets and the Customizer. Disables the block editor from managing widgets.
 * [Cleanup Multisite DB Tables (WP-CLI Custom Command)](https://github.com/shawnhooper/delete-orphaned-multisite-tables) - Finds and delete orphaned tables in a WordPress Multisite network using WP-CLI.
 * [CMB2 Attached Posts Field](https://github.com/CMB2/cmb2-attached-posts) - Custom field for Custom Metaboxes and Fields for WordPress for attaching posts to a page.
 * [CMB2 Code Snippet Library](https://github.com/CMB2/CMB2-Snippet-Library) - This is a community-maintained repository of code snippets that help modify the default behavior of CMB2.
@@ -81,8 +89,11 @@ A collection of plugins, starter themes and tools to make WordPress development 
 * [Custom Field Suite](https://wordpress.org/plugins/custom-field-suite/) - Visually add custom fields to your WordPress edit pages.
 * [Custom Field Suite Options Screens](https://wordpress.org/plugins/cfs-options-screens/) - Register options screens powered by Custom Field Suite.
 * [Custom Field Suite Yoast Analysis](https://wordpress.org/plugins/cfs-yoast-analysis/) - Integrate Custom Field Suite content in Yoast WordPress SEO analysis.
+* [Custom Layouts](https://wordpress.org/plugins/custom-layouts/) - Build a list or grid layout of any post type.  Design the look of each item in the layout using our powerful drag and drop template editor. 
 * [Customize Plugin Manager](https://wordpress.org/plugins/customize-plugin-manager/) - Manage plugins within the customizer (experimental).
 * [Debug Bar ElasticPress](https://github.com/10up/debug-bar-elasticpress) - A WordPress plugin that adds a Debug Bar panel to examine ElasticPress queries.
+* [Debug Log Manager](https://wordpress.org/plugins/debug-log-manager/) - Log errors via WP_DEBUG. Create, view and clear debug.log file.
+* [DebugPress](https://wordpress.org/plugins/debugpress/) - DebugPress is an easy to use plugin implementing popup for debugging and profiling currently loaded WordPress powered website page with support for intercepting AJAX requests.
 * [Debug Objects](https://wordpress.org/plugins/debug-objects/) - List filter and action-hooks, cache data, defined constants, queries, included scripts and styles, php and memory information and return of conditional tags only for admins, for debug, information or learning purposes.
 * [Debug Quick Look](https://github.com/norcross/debug-quick-look) - Creates an admin bar link to view or purge the debug log file.
 * [Debug Toolkit](https://wordpress.org/plugins/debug-toolkit/) - Code debug made easier and more enjoyable.  A suite of tools to help you debug your code.
@@ -102,7 +113,6 @@ A collection of plugins, starter themes and tools to make WordPress development 
 * [Duplicate Menu](https://wordpress.org/plugins/duplicate-menu/) - Easily duplicate your WordPress Menus.
 * [Duplicate Post](https://wordpress.org/plugins/duplicate-post-littlebizzy/) - Easily duplicate (clone) any blog post, custom post, or page in WordPress which are then saved in Draft mode, saving you tons of time and headache.
 * [Duplicate Page](https://wordpress.org/plugins/duplicate-page/) - Duplicate Posts, Pages and Custom Posts using single click.
-* [Easy Updates Manager](https://wordpress.org/plugins/stops-core-theme-and-plugin-updates/) - Manage and disable WordPress updates, including core, plugin, theme, and automatic updates - Works with Multisite and has built-in logging features.
 * [Easy Query](https://wordpress.org/plugins/easy-query/) - Easy Query is the fastest and simplest way to build and display WordPress queries without writing a single line of code.
 * [Edit Author Slug](https://wordpress.org/plugins/edit-author-slug/) - Allows an Admin (or capable user) to edit the author slug of a user, and change the Author Base.
 * [Extended CPTs](https://github.com/johnbillion/extended-cpts) - A library which provides extended functionality to WordPress custom post types, allowing developers to quickly build custom post types without having to write the same code again and again.
@@ -112,6 +122,7 @@ A collection of plugins, starter themes and tools to make WordPress development 
 * [FakerPress](https://wordpress.org/plugins/fakerpress/) - FakerPress is a clean way to generate fake data to your WordPress installation, great for developers who need testing.
 * [FastDev](https://wordpress.org/plugins/fastdev/) - Provides helpful information and functions for WordPress developers to make the development even faster.
 * [Favorites](https://github.com/kylephillips/favorites) - Simple and flexible favorite buttons for any post type.
+* [FluentSMTP](https://wordpress.org/plugins/fluent-smtp/) - The Ultimate SMTP Connection Plugin for WordPress.
 * [Fresh Plugins](https://wordpress.org/plugins/fresh-plugins/) - A simple plugin to allow fresh plugin re-installation of plugins from WordPress.org.
 * [GDPR Data Request Form](https://wordpress.org/plugins/gdpr-data-request-form/) - Integrates WordPress Core 4.9.6 GDPR tools to allow users/visitors to request Personal Data export/erasure with front-end forms.
 * [Gitium](https://wordpress.org/plugins/gitium/) - Keep all your code on git version control system.
@@ -119,8 +130,10 @@ A collection of plugins, starter themes and tools to make WordPress development 
 * [Gutenberg Ramp](https://wordpress.org/plugins/gutenberg-ramp/) - Allows theme authors to control the circumstances under which the Gutenberg editor loads. Options include "load" (1 loads all the time, 0 loads never) "post_ids" (load for particular posts) "post_types" (load for particular posts types.)
 * [Hide all notices in wp admin](https://github.com/pmgarman/hide-admin-notices) - Uses CSS to hide standard WordPress admin notices.
 * [Hide Backend Notices](https://wordpress.org/plugins/wp-hide-backed-notices/) - The Hide admin notices plugin adds “Hide notification forever” link for each admin notice. Click this link and plugin will filter this notice and you will never see it.
+* [Hole-in-One Migration](https://wordpress.org/plugins/hole-in-one-migration/) - Free site migration: export a whole site (files + database) to one file and import it on another host with chunked, resumable uploads that bypass hosting upload-size limits.
 * [HookPress](https://github.com/mohland/hookpress) - HookPress turns your WordPress-internal hooks into webhooks. Possible uses include generating push notifications or extending WordPress with non-PHP.
 * [Inactive Logout](https://wordpress.org/plugins/inactive-logout/) - Inactive logout provides functionality to log out any idle users defined specified time showing a message. Works for frontend as well.
+* [Insecure Content Warning](https://wordpress.org/plugins/insecure-content-warning/) - Prevent editors from adding insecure content in the editor.
 * [Invalid Login Redirect](https://github.com/CodeParrots/Invalid-Login-Redirect) - Invalid Login Redirect is a WordPress plugin that allows you to specify the number of times a user can enter invalid credentials before being redirected to a custom page of your choosing.
 * [Laps](https://github.com/Rarst/laps) - Light WordPress profiler.
 * [Laravel DD for WordPress](https://wordpress.org/plugins/laravel-dd/) - Use Laravel's dd() (die dump) function in your WordPress projects.
@@ -160,17 +173,20 @@ A collection of plugins, starter themes and tools to make WordPress development 
  [Plugin Load Filter](https://wordpress.org/plugins/plugin-load-filter/) - Although have installed a lot of plugins, if you do not want to activate for all of the pages, you will be able to deactivate unnecessary plugins of each individual page.
 * [Pods](https://wordpress.org/plugins/pods/) - Manage all your custom content needs in ONE location with the Pods Framework.
 * [Pollux](https://wordpress.org/plugins/pollux/) - Pollux is a theme-agnostic scaffolding plugin for WordPress.
+* [Posts 2 Posts Relationships](https://wordpress.org/plugins/posts-2-posts-relationships/) - Efficient many-to-many connections between posts, pages and custom post types.
 * [Postmenu](https://wordpress.org/plugins/postmenu/) - Duplicate Posts, Pages, Menus, Menu Links (Items of Menu).
 * [Post Meta Inspector](https://wordpress.org/plugins/post-meta-inspector/) - A quick and easy way to see post meta associated with any given post. When activated, this plugin prints your post meta keys and values inside of a post meta box.
 * [Post Type Switcher](https://wordpress.org/plugins/post-type-switcher/) - This plugin adds a simple post-type drop-down to the post editor interface, allowing you to reassign any post to a new post type.
 * [Piklist](https://github.com/piklist/piklist) - The most powerful framework available for WordPress.
 * [PWA](https://wordpress.org/plugins/pwa/) - Feature plugin to bring Progressive Web App (PWA) capabilities to Core.
 * [Public Post Preview](https://wordpress.org/plugins/public-post-preview/) - Enables you to give a link to anonymous users for public preview of any post type before it is published.
+* [Quick Purge Debug for WordPress](https://github.com/norcross/wp-quick-purge-debug) - Add ways to quickly purge the debug log file.
 * [One Call – WP REST API Extension](https://wordpress.org/plugins/one-call/) - Get featured images, categories, tags, taxonomies,custom fields & author details etc all together by one call from WordPress rest api to reduce responsed time.
 * [One-time Callbacks](https://github.com/stevegrunwell/one-time-callbacks) - Enable WordPress actions and filter callbacks to be called exactly once.
 * [Options Pixie](https://wordpress.org/plugins/options-pixie/) - List, filter, sort and view options records, even serialized and base64 encoded values.
 * [Override Comment Options](https://wordpress.org/plugins/override-comment-options/) - Enables override of "Automatically close comments on posts older than" option in the WP Discussion Settings.
 * [Redirect Front-end to Login | Headless WP](https://wordpress.org/plugins/redirect-front-end-to-login-headless-wp/) - Redirects all front-end pages to the login page, best for building a headless WP REST API backend.
+* [Regenerate Thumbnails Advanced](https://wordpress.org/support/plugin/regenerate-thumbnails-advanced/) - Regenerate Thumbnails Advanced (RTA) plugin comes in handy when you install a new WordPress theme on your site that has different image sizes.
 * [Reporting API](https://wordpress.org/plugins/reporting-api/) - WordPress plugin for receiving browser reports via a Reporting API endpoint.
 * [Remove WP Meta Tags and Links](https://wordpress.org/plugins/remove-wp-meta-tags/) - It is a very lightweight plugin for enable, disable or remove the unwanted meta tags and links from the source code.
 * [Remove WP Update Nags](https://wordpress.org/plugins/remove-wp-update-nags/) - Free WordPress plugin that removes all WP Update Nags, great for if you want to stay on WP 4.9.x and do not want to be constantly "reminded".
@@ -189,6 +205,7 @@ A collection of plugins, starter themes and tools to make WordPress development 
 * [Salt Shaker](https://wordpress.org/plugins/salt-shaker/) - A plugin that changes the WP salt values.
 * [Safe SVG](https://wordpress.org/plugins/safe-svg/) - WordPress has disallowed SVG uploading for some time because detecting one with malicious code inside it is hard to do. Well, one guy finally figured out a way to sanitize them, so he wrote this plugin that finally enables SVG uploads by passing them through his sanitizer. This SVG enabler is the only one that should be trusted.
 * [Search Regex](https://wordpress.org/plugins/search-regex/) - Adds search & replace functionality across posts, pages, comments, and meta-data, with full regular expression support.
+* [ShortPixel Image Optimizer](https://wordpress.org/plugins/shortpixel-image-optimiser/) - Freemium image optimization. Lossy, glossy, loseless. Images backup, WebP delivery, image resize, bulk optimization.
 * [The SEO Framework](https://wordpress.org/plugins/autodescription/) - A full-featured, yet less-bloated, alternative to the likes of Yoast and All-in-One SEO.
 * [ServerMonitor](https://wordpress.org/plugins/servermonitor/) -  A simple plugin to view server resource usage (ram, cpu, disk), check your PHP error log, and more.
 * [Send System Info](https://wordpress.org/plugins/send-system-info/) - Displays System Info for debugging.  This info can be emailed and/or displayed to support personnel via unique URL.
@@ -197,6 +214,9 @@ A collection of plugins, starter themes and tools to make WordPress development 
 * [Simple Custom CSS and JS](https://wordpress.org/plugins/custom-css-js/) - Easily add Custom CSS or JS to your website with an awesome editor.
 * [Site Health Manager](https://wordpress.org/plugins/site-health-manager/) - Site Health Manager allows you to customize your info data visibility.
 * [Site Health Tool Manager](https://wordpress.org/plugins/site-health-tool-manager/) - Control which tests appear in the the Site Health Tool.
+* [Sitemap UI](https://wordpress.org/plugins/sitemap-ui/) - Configure WP core sitemaps within the admin UI.
+* [Slash Admin](https://wordpress.org/plugins/slash-admin/) - Slash Admin lets you change various different options in a WordPress website, keeps them active even if you switch your theme and helps you create a friendlier Admin Panel for you and your editors.
+* [SQL Buddy](https://wordpress.org/plugins/sql-buddy/) - Your one-stop solution for WordPress database management. Edit your table data with a clean and straightforward user interface.
 * [Stop Emails](https://wordpress.org/plugins/stop-emails/) - Stops outgoing emails generated by WordPress core, plugins, and themes. All emails sent following the best practice of using wp_mail() will be stopped. If code uses the PHP mail() function directly, this plugin will not stop the email.
 * [Stream](https://wordpress.org/plugins/stream/) - With Stream, you’re never left in the dark about WordPress Admin activity.
 * [Style the Toolbar](https://wordpress.org/plugins/style-the-toolbar/) - Changes the admin toolbar to the colour scheme selected in the dashboard.
@@ -216,6 +236,7 @@ A collection of plugins, starter themes and tools to make WordPress development 
 * [View Admin As](https://github.com/JoryHogeveen/view-admin-as) - View the WordPress admin as a different role or visitor, switch between users, temporarily change your capabilities, set default screen settings for roles.
 * [Website File Changes Monitor](https://wordpress.org/plugins/website-file-changes-monitor/) - A hassle-free way to get alerted of file changes on your WordPress site & boost security.
 * [What The File](https://wordpress.org/plugins/what-the-file/) - What The File adds an option to your toolbar showing what file and template parts are used to display the page you are currently viewing. You can click the file name to directly edit it through the theme editor. Supports BuddyPress and Roots Theme.
+* [Where](https://wordpress.org/plugins/where/) - Display your WordPress site's environment type in the admin bar.
 * [Widget Options](https://wordpress.org/plugins/widget-options/) - Additional Widget options for better widget control.
 * [Wordfence](https://wordpress.org/plugins/wordfence/) - The top free WordPress security plugin. A true software-based WAF (web application firewall).
 * [WP-API Response Modify](https://github.com/outlandishideas/wp-api-response-modify) - Makes response JSON from the WP API sensible.
@@ -224,6 +245,7 @@ A collection of plugins, starter themes and tools to make WordPress development 
 * [WP Codeception](https://github.com/10up/wp-codeception) - Registers WP-CLI commands which allow you to execute Codeception tests.
 * [WP Crontrol](https://wordpress.org/plugins/wp-crontrol/) - WP Crontrol lets you view and control what's happening in the WP-Cron system.
 * [WP Dashboard Cleaner](https://wordpress.org/plugins/wp-dashboard-cleaner/) - The Admin can remove unwanted widgets / sections from your WordPress Dashboard.
+* [WP Data Access](https://wordpress.org/plugins/wp-data-access/) - Local and remote data administration, publication and app development tool available directly from the WordPress dashboard.
 * [WP Deploy Flow](https://wordpress.org/plugins/wp-deploy-flow/) - Deploy to and from remote environments.
 * [WP_Model](https://github.com/anthonybudd/WP_Model) - A simple drop-in abstract class for creating active record style eloquent-esque models of WordPress Posts.
 * [WP Widget Disable](https://wordpress.org/plugins/wp-widget-disable/) - Disable Sidebar and Dashboard Widgets with an easy to use interface. Simply use the checkboxes provided under Appearance -> Disable Widgets and select the Widgets you'd like to hide.
@@ -233,6 +255,7 @@ A collection of plugins, starter themes and tools to make WordPress development 
 * [WP Hammer](https://github.com/10up/wp-hammer) - This plugin adds a wp-cli ha command to clean your environment and prepare it for staging / development by removing Personally Identi.fiable Information.
 * [WP Hide & Security Enhancer](https://wordpress.org/plugins/wp-hide-security-enhancer/) - Hide and increase Security for your WordPress website instance using smart techniques. No files are changed on your server.
 * [WP Inspect](https://wordpress.org/plugins/wp-inspect/) - The WordPress Debug Plugin.
+* [WP Media Metadata Fix](https://wordpress.org/plugins/wp-media-metadata-fix/) - Fixes the metadata of the images in the Media library.
 * [WP Migrate DB Anonymization](https://wordpress.org/plugins/wp-migrate-db-anonymization/) - An extension to WP Migrate DB and WP Migrate DB Pro that anonymizes user data.
 * [WP Monitor](https://wordpress.org/plugins/wp-monitor/) - Collects important data from site and displays it on the dashboard.
 * [WP Notification Center](https://wordpress.org/plugins/wp-notification-center/) - Adds a notification center to WordPress, no more pages that are cluttered with notifications.
@@ -246,6 +269,7 @@ A collection of plugins, starter themes and tools to make WordPress development 
 * [WP Rollback](https://wordpress.org/plugins/wp-rollback/) - Rollback (or forward) any WordPress.org plugin or theme like a boss. 
 * [WP Safe Mode](https://wordpress.org/plugins/wp-safe-mode/) - Safe mode for debugging WordPress issues, without destroying your site for other visitors.
 * [WP Site Replicator](https://github.com/kasparsd/wp-cli-replicator) - Quickly create replicas of large production websites from WordPress eXtended RSS (WXR) export files.
+* [WP Sitemaps Config](https://wordpress.org/plugins/wp-sitemaps-config/) - Provides options to control all XML sitemaps generated by the WordPress core.
 * [WP Site Monitor](https://github.com/BWibrew/WP-Site-Monitor/) - Provides extra WP REST API endpoints to help manage sites remotely.
 * [WP SmartCrop](https://wordpress.org/plugins/wp-smartcrop/) - Allows you to set the ‘focal point’ of any image right from the media library, then crops your images to match your css rules _(no more squished aspect ratios)_, keeping that focal point not only in view but as near as possible to a ‘rule of thirds’ position in the image.
 * [WP Plugin Git SVN Sync](https://github.com/rayrutjes/wp-plugin-git-svn-sync) - Zero config synchronizing of Git repository with SVN for publishing WordPress plugins.
@@ -259,7 +283,8 @@ A collection of plugins, starter themes and tools to make WordPress development 
 * [WPOnion](http://github.com/wponion/) - ~ Lightweight & Flexible WP Options & Rapid Development Framework ~ 
 * [Yoast SEO: Search Index Purge](https://wordpress.org/plugins/yoast-seo-search-index-purge/) - Remove attachment URLs from Google's index as fast as possible to prevent thin content penalties.
 * [Yeoman WordPress Plugin Generator](https://github.com/WebDevStudios/generator-plugin-wp) - Yeoman generator for WordPress plugins.
-* [Upgrade for Unattach and Re-attach Media Attachments](https://wordpress.org/plugins/upgrade-for-unattach-re-attach-media-attachments/) - Unattach and Re-attach images and other attachments from within the media library. The plugin is similar to its predecessors but security and code refactoring has been done.
+* [Yeoman WordPress Plugin Generator](https://github.com/WebDevStudios/generator-plugin-wp) - Yeoman generator for WordPress plugins.
+* [Unlist Posts & Pages](https://wordpress.org/plugins/unlist-posts//) - Unlist Posts from dispying anywhere on the site, only access the post with a direct link.
 * [Uploads by Proxy](https://github.com/pdclark/uploads-by-proxy) - Load images from production site if missing in development environment.
 
 ## WordPress Starter Themes
